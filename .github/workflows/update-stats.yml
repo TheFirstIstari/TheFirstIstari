@@ -16,9 +16,7 @@ jobs:
 
       - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
-          # TEMP: proves the wiring with public data; switched to
-          # secrets.SUMMARY_GITHUB_TOKEN once the PAT exists.
-          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
           THEME: github_dark
